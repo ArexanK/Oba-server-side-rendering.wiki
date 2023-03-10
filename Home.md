@@ -6,4 +6,5 @@ Hier vindt je hoe het proces is verlopen ⬇️
 * [Analyseren](https://github.com/ArexanK/server-side-rendering/wiki/Analyseren)
 * [Bouwen](https://github.com/ArexanK/server-side-rendering/wiki/Bouwen)
 * [Ontwerpfase](https://github.com/ArexanK/server-side-rendering/wiki/Ontwerpfase)
+* [Integreren](https://github.com/ArexanK/server-side-rendering/wiki/Integreren)
 * 

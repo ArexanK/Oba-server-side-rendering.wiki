@@ -1,4 +1,4 @@
-Welkom dit is de wiki van project Squad-page FDND 2023
+Welkom dit is de wiki van project Server-side- rendering 
 
 Hier vindt je hoe het proces is verlopen ⬇️
 

@@ -9,7 +9,7 @@ Wat heb ik allemaal nodig vanuit JSON file? Ik heb een overzicht gemaakt met all
 ( insert GoodNotes) 
 
 
-Analyseren 2:
+# Analyseren 2:
 
 Ik heb vervolgens uitgewerkt wat voor pagina’s ik ga maken en hoe ik dat wil linken
 En voor welke pagina’s ik api voor ga gebruiken.

@@ -1,3 +1,4 @@
 # Ontwerpfase 
 
-![67D23FEB-EF0F-4FF9-9A3A-4DE45F85CB00](https://user-images.githubusercontent.com/94745953/224691337-5a8418f8-e1c9-4746-97a1-9b4470711a2d.jpeg)
+
+![F2656E82-F154-4E83-86EB-E5C99CDD6E62](https://user-images.githubusercontent.com/94745953/225082585-d2564da5-36a5-491a-a0b9-cc94f2c4ece4.jpeg)

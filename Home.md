@@ -1,4 +1,4 @@
-Welkom dit is de wiki van project Server-side- rendering 
+Welkom dit is de wiki van project Oba Server-side-rendering 
 
 Hier vindt je hoe het proces is verlopen ⬇️
 

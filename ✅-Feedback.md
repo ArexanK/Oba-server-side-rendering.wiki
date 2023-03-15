@@ -9,4 +9,7 @@
 - DLC wiki
 - Media queries& container queries
 
-ik heb 
+Ik heb feedback ontvangen en gegeven via GitHub issues. Ik heb samen met medestudenten samen gezeten en elkaar feedback gegeven, mondeling en via issues. Ik heb 11 issues gekregen op mijn code en design,
+aantal heb ik verwerkt en afgesloten met een comment. 
+
+[Issues Link](https://github.com/ArexanK/Oba-server-side-Api/issues)

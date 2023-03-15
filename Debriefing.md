@@ -1,7 +1,7 @@
 # Debriefing OBA 
  
  
-**Groep: ** 
+ Groep:
 Stefan van der Kort 
 Jalal Toufik 
 Arexan Kheyrdoon 

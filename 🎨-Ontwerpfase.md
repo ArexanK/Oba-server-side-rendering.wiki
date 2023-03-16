@@ -5,4 +5,4 @@ Voor de overzichten pagina heb ik 3 secties voor
 
 
 
-![4E581538-C579-4D88-8970-1C643DEFF5DB](https://user-images.githubusercontent.com/94745953/225607003-fca04598-1455-4279-88ca-9bba26441116.jpeg)
+![44FFBFE2-5448-45DF-B3C2-7B762ABBBFA1](https://user-images.githubusercontent.com/94745953/225615096-54b30517-3aa0-4679-803a-2dd64bb4d07a.jpeg)

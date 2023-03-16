@@ -18,5 +18,4 @@ Op de overzicht pagina heb ik deels van Api collectie tonen en vervolgens dit li
 ## Detail pagina's:
 Door te klikken op linken (boeken, cursussen en activiteiten) in de navbar ga je naar detail pagina's. Hier komt per onderwerp hele selectie tevoorschijn vanuit api, doormiddel te klikken op een boek kan je deze reserveren. 
 
-
-![44FFBFE2-5448-45DF-B3C2-7B762ABBBFA1](https://user-images.githubusercontent.com/94745953/225615096-54b30517-3aa0-4679-803a-2dd64bb4d07a.jpeg)
+![0E149459-71BD-496B-BB10-B3B321A54319](https://user-images.githubusercontent.com/94745953/225618629-7c2ef30f-80a4-463e-acd9-b2b0805ab130.jpeg)

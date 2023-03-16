@@ -1,6 +1,6 @@
 ## Ejs
 
-Ik ben eerst begonnen met head.ejs en ben ik gestart met maken van navbar en vervolgens gestyled met css. Daarna heb ik de mapje index.ejs gemaakt en 3 verschillende sections boeken, activiteiten en cursussen. Uit de Api van Oba heb ik uit 3 onderwerpen data verzamelt (boeken, cursussen en activiteiten). Ik ben gestart met onderzoeken van Json file dit hebben we gekregen van Oba via een aqua browser. Ik heb eerst opschreven wat ik nodig exact nodig heb vanuit json file. 
+Ik heb eerst een mapje views aangemaakt met daarin partials en vervolgens heb ik head.ejs en footer.ejs toegevoegd en ben ik gestart met maken van een navbar en een footer. Daarna heb ik de mapje index.ejs gemaakt en 3 verschillende sections boeken, activiteiten en cursussen. Uit de Api van Oba heb ik uit 3 onderwerpen data verzamelt (boeken, cursussen en activiteiten). Ik ben gestart met onderzoeken van Json file die wij hebben ontvangen van oba. Ik heb eerst opschreven wat ik exact nodig heb vanuit json file. 
 ( zie [Analyseren](https://github.com/ArexanK/Oba-server-side-rendering/wiki/🔎-Analyseren))
 
 

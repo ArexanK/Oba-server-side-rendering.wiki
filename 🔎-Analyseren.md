@@ -1,7 +1,7 @@
 # Analyseren 1:
 
 **Userstory 21:**
-Als oba lid wil ik de zoekresultaten kunnen filteren of sorteren, zodat ik gericht kan zoeken naar interessante boeken etc. 
+Als oba lid wil ik de zoekresultaten kunnen filteren of sorteren, zodat ik gericht kan zoeken naar interessante boeken, cursussen en activiteiten etc. 
 
 Voor dit project ben ik bij Oba gebleven en heb ik besloten om een nieuw website te maken met gebruik van rest Api en databases van Oba. 
 Ik heb voor userstory 21 gekozen omdat ik vond dat ik daaruit veel verschillende info uit json file kon halen. 

@@ -3,7 +3,9 @@
 # Code global scope URL's, Import en App.set :
 
 
-```import express from 'express'
+```js
+
+import express from 'express'
 
 const url = 'https://zoeken.oba.nl/api/v1'
 const activityURL = url + '/search/?q=special:all%20table:activiteiten&authorization=16c19e6083308c984c452600134989ba&output=json'
